@@ -1,0 +1,11 @@
+{
+  "name": "Blood & Organ Emergency Network",
+  "description": "Real-time AI-powered emergency network connecting blood donors, organ donors, hospitals, blood banks, and patients with instant GPS matching, inventory tracking, and predictive dispatch.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
